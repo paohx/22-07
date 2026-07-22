@@ -73,7 +73,7 @@ function checkStar() {
         score++;
         scoreText.textContent = score;
 
-        if (score >= 1) {
+        if (score >= 5) {
 
             quiz.style.display = "flex";
 
