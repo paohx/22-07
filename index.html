@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="index.css">
+
+<title>ta indo 21/07</title>
+
+</head>
+
+<body>
+
+<div class="logo">
+
+<img src="logo.png">
+
+<h1> fazendo caisas para deixar vc feliz</h1>
+
+</div>
+
+<div id="figurinhas"></div>
+
+
+<script src="index.js"></script>
+
+</body>
+
+
+
+<audio id="musica" loop>
+    <source src="sotam.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+document.addEventListener("click", () => {
+    document.getElementById("musica").play();
+}, { once: true });
+</script>
+
+</html>
